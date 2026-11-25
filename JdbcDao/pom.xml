@@ -88,6 +88,8 @@
             <plugin>
                 <groupId>org.jooq</groupId>
                 <artifactId>jooq-codegen-maven</artifactId>
+                <!-- FIX: pinned to match the jOOQ runtime (3.19.9) -->
+                <version>3.19.9</version>
                 <executions>
                     <execution>
                         <id>generate-sources</id>
